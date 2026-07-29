@@ -1,4 +1,4 @@
-## Hi, I'm Vinayaka 👋
+## Hi, I'm Vinayaka
 
 **Software Engineer** · MS in Software Engineering @ Rochester Institute of Technology
 
