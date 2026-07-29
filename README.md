@@ -1,16 +1,32 @@
-## Hi there 👋
+## Hi, I'm Vinayaka 👋
 
-<!--
-**4VinayakaV/4VinayakaV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer** · MS in Software Engineering @ Rochester Institute of Technology
 
-Here are some ideas to get you started:
+I build full-stack and AI-powered applications, and I'm drawn to the systems layer — distributed data, concurrency, and cloud infrastructure. Previously spent 2 years as a Software Engineer at **KPMG** shipping enterprise software. Currently looking for **full-time SWE roles starting early 2027**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔭 What I'm working on
+- **MiniLake** — a transactional upsert engine over object storage in Java (commit timeline, file-group concurrency control, incremental queries) — building the core ideas behind Apache Hudi from scratch to understand them deeply.
+
+### 🛠️ Tech I work with
+
+**Languages:** Java · Python · JavaScript · TypeScript · SQL · C++
+**Frontend:** React · Next.js · Tailwind CSS
+**Backend:** Flask · Node.js · REST APIs · PostgreSQL · DynamoDB
+**AI/ML:** OpenAI GPT-4o · Google Gemini API · scikit-learn · LLM integration
+**Cloud & Infra:** AWS (Lambda, API Gateway, DynamoDB, S3, Cognito) · Terraform · Docker · Kubernetes · CI/CD
+
+### 📌 Featured Projects
+| Project | What it is | Stack |
+|---|---|---|
+| [MiniLake](https://github.com/4VinayakaV/MiniLake) | Transactional storage engine over object storage | Java, Kubernetes, Parquet |
+| [AI Mock Interview Platform](https://github.com/4VinayakaV/AI-Powered-Mock-Interview-Application) | Full-stack AI interview app with real-time speech-to-text | Next.js, Flask, PostgreSQL, Gemini |
+| [AWSome Nutrition](https://github.com/4VinayakaV/AWSome-Nutrition) | Serverless AI nutrition platform, 100% IaC | AWS, Terraform, OpenAI |
+| [Hospital Readmission Predictor](https://github.com/4VinayakaV/early-hospital-readmission-predictor) | ML pipeline on 101K records, recall-optimized | Python, scikit-learn, PCA, SMOTE |
+
+### 📫 Reach me
+[LinkedIn](https://www.linkedin.com/in/vinayaka-viswanatha04) · vv1629@rit.edu
+
+---
+<sub>Open to full-time Software Engineer roles · Graduating December 2026</sub>
