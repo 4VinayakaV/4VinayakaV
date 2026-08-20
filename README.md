@@ -51,7 +51,7 @@ I build full-stack and AI-powered applications, and I'm drawn to the systems lay
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Agentic Job Search](https://github.com/4VinayakaV/Agentic-Job-Search) | Full-stack pipeline that scrapes, classifies (via Claude), and serves entry-level SWE job matches | Flask, React, PostgreSQL (Neon), Claude API |
+| [Agentic Job Search](https://github.com/4VinayakaV/Agentic_Job_Search) | Full-stack pipeline that scrapes, classifies (via Claude), and serves entry-level SWE job matches | Flask, React, PostgreSQL (Neon), Claude API |
 | [MiniLake](https://github.com/4VinayakaV/MiniLake) | Transactional storage engine over object storage | Java, Kubernetes, Parquet |
 | [AI Mock Interview Platform](https://github.com/4VinayakaV/AI-Powered-Mock-Interview-Application) | Full-stack AI interview app with real-time speech-to-text | Next.js, Flask, PostgreSQL, Gemini |
 | [AWSome Nutrition](https://github.com/4VinayakaV/AWSome-Nutrition) | Serverless AI nutrition platform, 100% IaC | AWS, Terraform, OpenAI |
